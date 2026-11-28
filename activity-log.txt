@@ -1,3 +1,4 @@
 2026-11-27 23:03:56 fix values 14399
 2026-11-27 23:55:43 refactor examples slightly 23385
 2026-11-28 04:55:40 document overview as planned 30244
+2026-11-28 07:08:22 adjust labels 736
