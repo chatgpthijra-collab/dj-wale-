@@ -35,3 +35,4 @@
 2026-12-01 05:09:04 simplify examples as planned 636
 2026-12-01 09:57:04 update template a bit 29239
 2026-12-01 12:13:43 streamline descriptions slightly 3091
+2026-12-01 15:37:16 correct outline as planned 25864
