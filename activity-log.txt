@@ -64,3 +64,4 @@
 2026-12-04 11:10:07 clean up changelog 12152
 2026-12-04 13:16:07 refresh template a bit 2084
 2026-12-04 15:06:24 organize template as planned 28337
+2026-12-04 16:13:42 adjust metadata 28978
