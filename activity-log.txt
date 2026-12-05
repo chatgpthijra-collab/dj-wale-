@@ -75,3 +75,4 @@
 2026-12-05 07:19:37 restructure overview slightly 16727
 2026-12-05 08:56:45 improve wording a bit 12309
 2026-12-05 11:58:19 improve checklist 27949
+2026-12-05 13:07:16 polish paths for clarity 13764
