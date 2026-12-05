@@ -72,3 +72,4 @@
 2026-12-05 01:02:39 clean up details for clarity 8182
 2026-12-05 03:52:06 review notes 4141
 2026-12-05 04:53:47 restructure data for clarity 32563
+2026-12-05 07:19:37 restructure overview slightly 16727
